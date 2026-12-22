@@ -1,4 +1,4 @@
-import PicCat from './assets/p1.png';
+import CourseCard from './components/CourseCard';
 import Header from './components/Header';
 function App() {
   return (
@@ -9,59 +9,31 @@ function App() {
         {/* course list */}
         <div className="mt-5 grid grid-cols-2 p-3 gap-6">
           {/*  course card*/}
-          <div className="flex h-52 w-full border border-amber-300 shadow-sm rounded-md p-4 transform hover:scale-105 duration-300 transition-all">
-            <img src={PicCat} alt="" className="h-full w-1/2" />
-            <div className="space-y-6 text-center w-1/2">
-              <h2>title</h2>
-              <p>description</p>
-              <span>price</span>
-            </div>
-          </div>
-
-          {/*  course card*/}
-          <div className="flex h-52 w-full border border-amber-300 shadow-sm rounded-md p-4">
-            <img
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSICmPX7HVrXVG2gS_IWLY_caJf42RHkS3GgaBlU_cUAQ&s=10"
-              alt=""
-              className="h-full w-1/2"
-            />
-
-            <div className="space-y-6 text-center w-1/2">
-              <h2>title</h2>
-              <p>description</p>
-              <span>price</span>
-            </div>
-          </div>
-
-          {/*  course card*/}
-          <div className="flex h-52 w-full border border-amber-300 shadow-sm rounded-md p-4">
-            <img
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSICmPX7HVrXVG2gS_IWLY_caJf42RHkS3GgaBlU_cUAQ&s=10"
-              alt=""
-              className="h-full w-1/2"
-            />
-
-            <div className="space-y-6 text-center w-1/2">
-              <h2>title</h2>
-              <p>description</p>
-              <span>price</span>
-            </div>
-          </div>
-
-          {/*  course card*/}
-          <div className="flex h-52 w-full border border-amber-300 shadow-sm rounded-md p-4">
-            <img
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSICmPX7HVrXVG2gS_IWLY_caJf42RHkS3GgaBlU_cUAQ&s=10"
-              alt=""
-              className="h-full w-1/2"
-            />
-
-            <div className="space-y-6 text-center w-1/2">
-              <h2>title</h2>
-              <p>description</p>
-              <span>price</span>
-            </div>
-          </div>
+          {/* props */}
+          <CourseCard
+            title="HTML CSS JAVASCRIPT"
+            desc="Learning web design!"
+            price="39"
+            image="https://cloudfront.net"
+          />
+          <CourseCard
+            title="RESPONSIVE WEB DESIGN"
+            desc="Master HTML5, CSS3, and mobile-first layouts."
+            price="49"
+            image="https://openlibrary.org"
+          />
+          <CourseCard
+            title="PRINCIPLES OF WEB DESIGN"
+            desc="Understand UI/UX, typography, and site architecture."
+            price="45"
+            image="https://openlibrary.org"
+          />
+          <CourseCard
+            title="JAVASCRIPT & JQUERY"
+            desc="Interactive front-end web development."
+            price="55"
+            image="https://openlibrary.org"
+          />
         </div>
       </div>
     </div>
