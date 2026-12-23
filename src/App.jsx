@@ -1,39 +1,19 @@
 import CourseCard from './components/CourseCard';
 import Header from './components/Header';
+import ProductCard from './components/ProductCard';
+import { courses } from './data/courses';
+import { products } from './data/products';
 function App() {
   return (
     <div className="w-full min-h-screen flex justify-center items-center bg-amber-50">
       <div className="w-10/12 mx-auto ">
         {/* header */}
         <Header />
-        {/* course list */}
-        <div className="mt-5 grid grid-cols-2 p-3 gap-6">
-          {/*  course card*/}
-          {/* props */}
-          <CourseCard
-            title="HTML CSS JAVASCRIPT"
-            desc="Learning web design!"
-            price="39"
-            image="https://cloudfront.net"
-          />
-          <CourseCard
-            title="RESPONSIVE WEB DESIGN"
-            desc="Master HTML5, CSS3, and mobile-first layouts."
-            price="49"
-            image="https://openlibrary.org"
-          />
-          <CourseCard
-            title="PRINCIPLES OF WEB DESIGN"
-            desc="Understand UI/UX, typography, and site architecture."
-            price="45"
-            image="https://openlibrary.org"
-          />
-          <CourseCard
-            title="JAVASCRIPT & JQUERY"
-            desc="Interactive front-end web development."
-            price="55"
-            image="https://openlibrary.org"
-          />
+        {/* grid  */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+          {products.map((p) => (
+            <ProductCard key={p.id} product={p} />
+          ))}
         </div>
       </div>
     </div>
